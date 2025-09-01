@@ -1,5 +1,0 @@
-{
-  "name": "React Digital Alarm Clock",
-  "description": "A simple, customizable digital alarm clock application built with React and Tailwind CSS. It supports 12-hour and 24-hour formats, allows setting multiple alarms, and lets you customize the color of each individual time digit.",
-  "requestFramePermissions": []
-}
